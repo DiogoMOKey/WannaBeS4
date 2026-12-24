@@ -1,0 +1,28 @@
+# Godot editor and import cache
+.godot/
+*.tmp
+
+# Godot binaries (download separately, see README)
+tools/godot/
+
+# Build output (rebuild with --export-pack, see README)
+*.pck
+*.exe
+export_credentials.cfg
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# Blender backups
+*.blend1
+*.blend2
+
+# Logs, editors, OS
+*.log
+.vscode/
+.idea/
+Thumbs.db
+Desktop.ini
+.DS_Store
